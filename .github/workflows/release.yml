@@ -108,5 +108,5 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "$VERSION" dist/* --repo "$GITHUB_REPOSITORY" --title "$VERSION" --verify-tag \
+          gh release create "$VERSION" dist/* --repo "$GITHUB_REPOSITORY" --title "Ninja Gaiden Black for Switch $VERSION" --verify-tag \
             --notes "Our own binaries only (homebrew NROs and the user-side tools). No game data. Verify with SHA256SUMS. See docs/RELEASING.md."
